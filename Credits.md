@@ -71,11 +71,14 @@
 > BasicallyImEric
 
 ***
-* **[記録のために](https://www.pixiv.net/artworks/71194018)**
-> elrem
+* **[#183 Ex Mahina](https://www.pixiv.net/artworks/80104335)**
+> Lu
 
 * **[Room Clearing](https://twitter.com/GTO_Mason2/status/1390980727085223941)**
 > ゴトー
 ***
 * Producer
 > Loyalists
+
+* Assistance 
+> ╭(꒪꒳꒪)╮「 ЪУЪ」
