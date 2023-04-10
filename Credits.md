@@ -64,6 +64,12 @@
 * **[Sangvis Units](https://emptyskk.gumroad.com/l/sangvisunits_pack1?layout=profile)**
 > empty
 
+* **[Destroyer](https://www.pixiv.net/artworks/101612557)**
+> BasicallyImEric
+
+* **[Dreamer](https://www.pixiv.net/artworks/101612557)**
+> BasicallyImEric
+
 ***
 * **[記録のために](https://www.pixiv.net/artworks/71194018)**
 > elrem
