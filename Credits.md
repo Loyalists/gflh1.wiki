@@ -7,14 +7,14 @@
 
 > eLLine
 
-* **[HK416](https://www.pixiv.net/artworks/91766904)**
-> Aerk
+* **[Negev](https://www.pixiv.net/artworks/98252008)**
+> Rinyu
 
 * **[UMP9](https://www.pixiv.net/artworks/90953921)**
 > Aerk
 
-* **[UMP45](https://twitter.com/fuku_1028_)**
-> FUKU
+* **[Super SASS](https://www.pixiv.net/artworks/100620460)**
+> マキス
 
 * **[G11](https://www.pixiv.net/artworks/82379826)**
 > Carlos
