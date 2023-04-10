@@ -10,14 +10,11 @@
 * **[Negev](https://www.pixiv.net/artworks/98252008)**
 > Rinyu
 
-* **[UMP9](https://www.pixiv.net/artworks/90953921)**
-> Aerk
+* **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
+> Anon03361462
 
 * **[Super SASS](https://www.pixiv.net/artworks/100620460)**
 > マキス
-
-* **[G11](https://www.pixiv.net/artworks/82379826)**
-> Carlos
 
 * **[Type-97](https://www.pixiv.net/artworks/74266986)**
 > Carlos
