@@ -37,8 +37,8 @@
 * **[AK-74M](https://www.pixiv.net/artworks/92935450)**
 > Various voice
 
-* **[SP9](https://steamcommunity.com/sharedfiles/filedetails/?id=2879411844)**
-> XzDash
+* **[SP9](https://www.pixiv.net/artworks/103353470)**
+> IW4R
 
 * **[TAC-50](https://steamcommunity.com/sharedfiles/filedetails/?id=2842026326)**
 > XzDash
@@ -51,9 +51,6 @@
 
 * **[RFB](https://www.pixiv.net/artworks/81661321)**
 > NxhardcorE
-
-* **[RPK-16](https://www.pixiv.net/artworks/96079097)**
-> Alpha
 
 * **[Dima](https://www.pixiv.net/artworks/101258624)**
 > Loyalists
